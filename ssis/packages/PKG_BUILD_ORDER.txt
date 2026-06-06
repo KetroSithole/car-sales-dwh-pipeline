@@ -1,0 +1,10 @@
+PKG_00_Init_Run.dtsx
+PKG_10_Extract_CSV_to_Staging.dtsx
+PKG_20_Load_Dimensions.dtsx
+PKG_30_Load_FactSales.dtsx
+PKG_90_Data_Quality_Checks.dtsx
+PKG_99_Finalize_Run.dtsx
+PKG_Master_CarSales.dtsx
+
+Master package should orchestrate execution in the order above with precedence constraints.
+Use one shared OLE DB connection manager parameterized by p_DB_ConnectionString.

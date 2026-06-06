@@ -1,0 +1,18 @@
+# Python cache (safe to ignore if not used)
+__pycache__/
+*.pyc
+
+# SSIS build artifacts
+*.dtproj.user
+*.suo
+*.ispac
+bin/
+obj/
+
+# Logs and temp
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
